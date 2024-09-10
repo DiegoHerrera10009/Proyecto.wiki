@@ -1,6 +1,6 @@
 # Requerimientos del Software para Cajero Automático
 
-## Requerimientos Funcionales
+## Requerimientos
 
 1. **Autenticación del Usuario**
    - El sistema debe permitir que los usuarios se autentiquen utilizando una tarjeta bancaria y un PIN.
