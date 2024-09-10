@@ -1,1 +1,1 @@
-Welcome to the Proyecto wiki!
+Clone this wiki locally: https://github.com/DiegoHerrera10009/Proyecto.wiki.git
