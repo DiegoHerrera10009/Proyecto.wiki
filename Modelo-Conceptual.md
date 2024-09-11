@@ -1,3 +1,9 @@
+
+![image](https://github.com/user-attachments/assets/81dc1f5c-4cf7-4851-83de-bc3e646467b7)
+
+
+
+
 | CONCEPTO            | DESCRIPCIÓN                                                                 | OBSERVACIONES      |
 |---------------------|-----------------------------------------------------------------------------|--------------------|
 | USUARIO             | Representa al cliente que usa el cajero automático mediante autenticación.   | Puede tener varias cuentas bancarias asociadas. |
