@@ -8,11 +8,7 @@
 
 ---
 
-La información de esta wiki está destinada a documentar el proyecto de software para cajero automático y es un ejemplo metodológico que puede ser modificado según los requerimientos del lector.
 
-Cordialmente,
-
-**[Tu Nombre]**
 
 
 
