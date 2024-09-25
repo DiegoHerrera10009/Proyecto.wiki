@@ -9,6 +9,6 @@
 - [Historias de Usuario](Historias-de-Usuario)
 
 ## Diseño
-- [Diagrama casos de uso](Diagrama de casos de uso)
+- [Diagrama casos de uso](Diagrama-de-casos-de-uso)
 - [Diagrama de Clases (UML)](Diagrama de Clases (UML))
 - [Diagrama de Componentes](Diagrama de Componentes)
