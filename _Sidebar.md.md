@@ -10,5 +10,5 @@
 
 ## Diseño
 - [Diagrama casos de uso](Diagrama-de-casos-de-uso)
-- [Diagrama de Clases (UML)](Diagrama de Clases (UML))
-- [Diagrama de Componentes](Diagrama de Componentes)
+- [Diagrama de Clases (UML)](Diagrama-de-Clases-(UML))
+- [Diagrama de Componentes](Diagrama-de-Componentes)
