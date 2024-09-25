@@ -8,5 +8,7 @@
 - [Casos de Uso](Casos-de-Uso)
 - [Historias de Usuario](Historias-de-Usuario)
 
-## Diseño UML de la Solución
-- [Diseño UML de la Solución](Diseno-UML)
+##Diseño
+- [Diagrama casos de uso]
+- [Diagrama de Clases (UML)]
+- [Diagrama de Componentes]
