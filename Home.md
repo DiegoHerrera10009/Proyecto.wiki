@@ -3,6 +3,8 @@
 | Integrantes                      | Correo                           | Rol           |
 |--------------------------        |----------------------------------|---------------|
 | [Diego Alejandro Herrera]        | dherrerab1@ucentral.edu.co       | Desarrollador |
+| [Erick Daniel Buritica  ]        | eburiticam@ucentral.edu.co       | Desarrollador |
+
 
 
 
