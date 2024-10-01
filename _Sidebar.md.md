@@ -12,3 +12,6 @@
 - [Diagrama casos de uso](Diagrama-de-casos-de-uso)
 - [Diagrama de Clases (UML)](Diagrama-de-Clases-(UML))
 - [Diagrama de Componentes](Diagrama-de-Componentes)
+
+## Plan de pruebas
+- [Plan de pruebas](Plan-de-pruebas)
