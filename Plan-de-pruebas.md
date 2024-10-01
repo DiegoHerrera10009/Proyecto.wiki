@@ -7,7 +7,7 @@
 ### Información General
 | Aplicación de Software | Tester             | Versión de lanzamiento | Fecha           |
 |------------------------|--------------------|------------------------|-----------------|
-| Software para Cajero Automático | [Nombre del Tester] | 1.0                    | [Fecha de ejecución] |
+| Software para Cajero Automático | Giovanni | 1.0                    | [Fecha de ejecución] |
 
 ---
 
