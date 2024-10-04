@@ -5,7 +5,7 @@
 ### Información General
 | Aplicación de Software | Tester             | Versión de lanzamiento | Fecha           |
 |------------------------|--------------------|------------------------|-----------------|
-| Software para Cajero Automático | [Nombre del Tester] | 1.0                    | [Fecha de ejecución] |
+| Software para Cajero Automático | [Giovanny ] | 1.0                    | [Fecha de ejecución] |
 
 ---
 
@@ -46,7 +46,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -61,7 +61,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -76,7 +76,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -91,7 +91,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -106,7 +106,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -121,7 +121,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -136,7 +136,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -145,7 +145,7 @@
 ### Información General
 | Aplicación de Software | Tester             | Versión de lanzamiento | Fecha           |
 |------------------------|--------------------|------------------------|-----------------|
-| Software para Cajero Automático | [Nombre del Tester] | 1.0                    | [Fecha de ejecución] |
+| Software para Cajero Automático | [Giovanny] | 1.0                    | [Fecha de ejecución] |
 
 ---
 
@@ -162,7 +162,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Ninguna / Detalles adicionales]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -177,7 +177,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -192,7 +192,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -207,7 +207,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -222,7 +222,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -237,7 +237,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | ]   |
 
 ---
 
@@ -252,7 +252,7 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
 
 ---
 
@@ -267,4 +267,4 @@
 
 | Resultado obtenido                                           | Calificación        | Observaciones                      |
 |-------------------------------------------------------------|---------------------|-------------------------------------|
-| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | [Detalles adicionales si aplica]   |
+| [Resultado de la prueba]                                     | [Aprobado/No Aprobado] | []   |
