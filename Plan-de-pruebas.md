@@ -5,7 +5,7 @@
 ### Información General
 | Aplicación de Software | Tester             | Versión de lanzamiento | Fecha           |
 |------------------------|--------------------|------------------------|-----------------|
-| Software para Cajero Automático | [Giovanny ] | 1.0                    | [Fecha de ejecución] |
+| Software para Cajero Automático | [Giovanny ] | 1.0                    | [] |
 
 ---
 
@@ -145,7 +145,7 @@
 ### Información General
 | Aplicación de Software | Tester             | Versión de lanzamiento | Fecha           |
 |------------------------|--------------------|------------------------|-----------------|
-| Software para Cajero Automático | [Giovanny] | 1.0                    | [Fecha de ejecución] |
+| Software para Cajero Automático | [Giovanny] | 1.0                    | [] |
 
 ---
 
